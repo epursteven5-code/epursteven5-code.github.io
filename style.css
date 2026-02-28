@@ -1,0 +1,77 @@
+body{
+margin:0;
+font-family:Arial;
+background:#0f172a;
+color:white;
+scroll-behavior:smooth;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 40px;
+background:#020617;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+}
+
+.hero{
+text-align:center;
+padding:80px;
+}
+
+.profile{
+width:160px;
+border-radius:50%;
+}
+
+.btn{
+background:#38bdf8;
+padding:10px 20px;
+color:black;
+text-decoration:none;
+border-radius:6px;
+}
+
+section{
+padding:60px;
+text-align:center;
+}
+
+.skill{
+width:60%;
+margin:auto;
+}
+
+.bar{
+background:#1e293b;
+height:10px;
+border-radius:5px;
+}
+
+.bar span{
+display:block;
+height:10px;
+background:#38bdf8;
+border-radius:5px;
+}
+
+.card{
+background:#1e293b;
+margin:20px auto;
+padding:20px;
+width:60%;
+border-radius:10px;
+}
